@@ -1,10 +1,11 @@
 {
+    "name": "cmake-example",
     "build": {
         "dockerfile": "Dockerfile",
         "context": ".."
     },
 
-    "remoteUser": "user",
+    "remoteUser": "ubuntu",
 
     "customizations": {
         "vscode": {
