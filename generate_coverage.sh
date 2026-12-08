@@ -6,7 +6,7 @@ set -e
 rm -f coverage.info
 rm -rf out
 
-cmake -B build -D CMAKE_BUILD_TYPE=Debug -D WITH_COVERAGE=ON -D WITHOUT_TIFY=ON
+cmake -B build -D CMAKE_BUILD_TYPE=Debug -D WITH_COVERAGE=ON -D WITHOUT_TIDY=ON
 cmake --build build
 ctest --test-dir build
 ctest -T coverage --test-dir build
